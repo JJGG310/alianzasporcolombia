@@ -6,8 +6,8 @@
       "mecanismo": "API propia /api/timeline (actualmente caída) — el Supabase del sitio exige autenticación",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-11-29T18:26:44Z",
-      "duracion": "8.546817099s",
+      "obtenido": "2026-11-30T00:36:16Z",
+      "duracion": "8.448086142s",
       "nota": "endpoint público caído (500, error de blockchain); el Supabase del sitio exige autenticación (401). Sin datos públicos disponibles — se reintenta en cada corrida.",
       "error": "timeline: tras 4 intentos: https://aidtrace-rastroayuda.vercel.app/api/timeline?limit=100\u0026cursor=0 devolvió 500"
     },
@@ -17,8 +17,8 @@
       "mecanismo": "Convex HTTP query API (udf needs:list; descubierto interceptando el WebSocket)",
       "ok": true,
       "total": 65,
-      "obtenido": "2026-11-29T18:26:35Z",
-      "duracion": "366.319298ms"
+      "obtenido": "2026-11-30T00:36:08Z",
+      "duracion": "96.172888ms"
     },
     {
       "fuente": "calisolidario",
@@ -26,8 +26,8 @@
       "mecanismo": "payload RSC de Next.js embebido en el HTML de /necesidades y /ofertas",
       "ok": true,
       "total": 193,
-      "obtenido": "2026-11-29T18:26:36Z",
-      "duracion": "383.952737ms"
+      "obtenido": "2026-11-30T00:36:07Z",
+      "duracion": "518.51861ms"
     },
     {
       "fuente": "haciendo-comunidad",
@@ -35,8 +35,8 @@
       "mecanismo": "API REST de Firestore con lectura anónima (colecciones reportes_ayuda y comunidad_servicios; la colección desaparecidos se omite a propósito)",
       "ok": true,
       "total": 89,
-      "obtenido": "2026-11-29T18:26:35Z",
-      "duracion": "1.21861832s",
+      "obtenido": "2026-11-30T00:36:08Z",
+      "duracion": "1.584947251s",
       "nota": "No se leyó la colección 'desaparecidos' por política de datos personales."
     },
     {
@@ -45,8 +45,8 @@
       "mecanismo": "API REST pública (/api/snapshot, /api/novedades, /api/config)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-11-29T18:26:35Z",
-      "duracion": "59.039241ms",
+      "obtenido": "2026-11-30T00:36:07Z",
+      "duracion": "91.140874ms",
       "error": "snapshot: https://mapa-emergencia.artefactofilms.workers.dev/api/snapshot devolvió 404: error code: 1042\n"
     },
     {
@@ -55,8 +55,8 @@
       "mecanismo": "arreglos JS embebidos en el HTML (React vía Babel standalone, sin API)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-11-29T18:26:36Z",
-      "duracion": "351.140454ms",
+      "obtenido": "2026-11-30T00:36:08Z",
+      "duracion": "376.160209ms",
       "error": "no se pudo extraer ningún arreglo JS del HTML: el sitio cambió de forma (se esperaban PUNTOS, ALBERGUES, CLINICAS, AYUDAS, ALTA_PRIORIDAD, NECESIDADES_GENERALES, NO_DESPLAZARSE, ACTUALIZACIONES)"
     },
     {
@@ -65,8 +65,8 @@
       "mecanismo": "Google Sheets publicado como CSV (descubierto en SHEET_CSV_URL del HTML)",
       "ok": true,
       "total": 50,
-      "obtenido": "2026-11-29T18:26:36Z",
-      "duracion": "954.300958ms"
+      "obtenido": "2026-11-30T00:36:07Z",
+      "duracion": "723.227669ms"
     },
     {
       "fuente": "sismoinfo",
@@ -74,9 +74,9 @@
       "mecanismo": "API REST propia (/api/buildings y /api/anuncios; /api/disappeared se omite a propósito)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-11-29T18:26:35Z",
-      "duracion": "7.679554508s",
-      "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-11-29T18:26:43Z is after 2026-11-09T04:41:22Z"
+      "obtenido": "2026-11-30T00:36:07Z",
+      "duracion": "6.612149349s",
+      "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-11-30T00:36:13Z is after 2026-11-09T04:41:22Z"
     },
     {
       "fuente": "window-of-hope",
@@ -84,12 +84,12 @@
       "mecanismo": "página informativa estática (sin dataset; no hace peticiones de datos)",
       "ok": true,
       "total": 1,
-      "obtenido": "2026-11-29T18:26:36Z",
-      "duracion": "1.227641082s",
+      "obtenido": "2026-11-30T00:36:08Z",
+      "duracion": "1.370185031s",
       "nota": "sin dataset estructurado; se conserva como fuente informativa/editorial"
     }
   ],
-  "generado": "2026-11-29T18:26:35Z",
+  "generado": "2026-11-30T00:36:07Z",
   "informe": {
     "entrada": 504,
     "salida": 495,
