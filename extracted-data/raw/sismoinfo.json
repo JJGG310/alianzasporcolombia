@@ -3,9 +3,9 @@
   "url": "https://sismoinfo.co/",
   "mecanismo": "API REST propia (/api/buildings y /api/anuncios; /api/disappeared se omite a propósito)",
   "ok": false,
-  "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-08T21:40:25Z is after 2026-11-09T04:41:22Z",
-  "duracion": "6.83823107s",
-  "obtenido": "2026-12-08T21:40:18Z",
+  "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-09T06:19:01Z is after 2026-11-09T04:41:22Z",
+  "duracion": "7.133859033s",
+  "obtenido": "2026-12-09T06:18:54Z",
   "total": 0,
   "puntos": null
 }
