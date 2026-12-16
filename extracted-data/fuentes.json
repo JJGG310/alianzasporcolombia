@@ -6,8 +6,8 @@
       "mecanismo": "API propia /api/timeline (actualmente caída) — el Supabase del sitio exige autenticación",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-12-15T23:35:05Z",
-      "duracion": "8.940703628s",
+      "obtenido": "2026-12-16T10:47:09Z",
+      "duracion": "8.182633128s",
       "nota": "endpoint público caído (500, error de blockchain); el Supabase del sitio exige autenticación (401). Sin datos públicos disponibles — se reintenta en cada corrida.",
       "error": "timeline: tras 4 intentos: https://aidtrace-rastroayuda.vercel.app/api/timeline?limit=100\u0026cursor=0 devolvió 500"
     },
@@ -17,8 +17,8 @@
       "mecanismo": "Convex HTTP query API (udf needs:list; descubierto interceptando el WebSocket)",
       "ok": true,
       "total": 65,
-      "obtenido": "2026-12-15T23:34:56Z",
-      "duracion": "478.47222ms"
+      "obtenido": "2026-12-16T10:47:01Z",
+      "duracion": "262.539602ms"
     },
     {
       "fuente": "calisolidario",
@@ -26,8 +26,8 @@
       "mecanismo": "payload RSC de Next.js embebido en el HTML de /necesidades y /ofertas",
       "ok": true,
       "total": 193,
-      "obtenido": "2026-12-15T23:34:56Z",
-      "duracion": "555.362263ms"
+      "obtenido": "2026-12-16T10:47:01Z",
+      "duracion": "242.985153ms"
     },
     {
       "fuente": "haciendo-comunidad",
@@ -35,8 +35,8 @@
       "mecanismo": "API REST de Firestore con lectura anónima (colecciones reportes_ayuda y comunidad_servicios; la colección desaparecidos se omite a propósito)",
       "ok": true,
       "total": 89,
-      "obtenido": "2026-12-15T23:34:55Z",
-      "duracion": "1.167673409s",
+      "obtenido": "2026-12-16T10:47:02Z",
+      "duracion": "2.184217834s",
       "nota": "No se leyó la colección 'desaparecidos' por política de datos personales."
     },
     {
@@ -45,8 +45,8 @@
       "mecanismo": "API REST pública (/api/snapshot, /api/novedades, /api/config)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-12-15T23:34:55Z",
-      "duracion": "70.544768ms",
+      "obtenido": "2026-12-16T10:47:01Z",
+      "duracion": "98.711242ms",
       "error": "snapshot: https://mapa-emergencia.artefactofilms.workers.dev/api/snapshot devolvió 404: error code: 1042\n"
     },
     {
@@ -55,8 +55,8 @@
       "mecanismo": "arreglos JS embebidos en el HTML (React vía Babel standalone, sin API)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-12-15T23:34:56Z",
-      "duracion": "249.698266ms",
+      "obtenido": "2026-12-16T10:47:02Z",
+      "duracion": "287.831805ms",
       "error": "no se pudo extraer ningún arreglo JS del HTML: el sitio cambió de forma (se esperaban PUNTOS, ALBERGUES, CLINICAS, AYUDAS, ALTA_PRIORIDAD, NECESIDADES_GENERALES, NO_DESPLAZARSE, ACTUALIZACIONES)"
     },
     {
@@ -65,8 +65,8 @@
       "mecanismo": "Google Sheets publicado como CSV (descubierto en SHEET_CSV_URL del HTML)",
       "ok": true,
       "total": 50,
-      "obtenido": "2026-12-15T23:34:57Z",
-      "duracion": "729.589177ms"
+      "obtenido": "2026-12-16T10:47:02Z",
+      "duracion": "817.939966ms"
     },
     {
       "fuente": "sismoinfo",
@@ -74,8 +74,8 @@
       "mecanismo": "API REST propia (/api/buildings y /api/anuncios; /api/disappeared se omite a propósito)",
       "ok": false,
       "total": 0,
-      "obtenido": "2026-12-15T23:34:55Z",
-      "duracion": "2m5.633690525s",
+      "obtenido": "2026-12-16T10:47:01Z",
+      "duracion": "2m5.603916532s",
       "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": dial tcp 216.238.114.227:443: i/o timeout"
     },
     {
@@ -84,12 +84,12 @@
       "mecanismo": "página informativa estática (sin dataset; no hace peticiones de datos)",
       "ok": true,
       "total": 1,
-      "obtenido": "2026-12-15T23:34:56Z",
-      "duracion": "1.25279912s",
+      "obtenido": "2026-12-16T10:47:01Z",
+      "duracion": "572.351287ms",
       "nota": "sin dataset estructurado; se conserva como fuente informativa/editorial"
     }
   ],
-  "generado": "2026-12-15T23:34:55Z",
+  "generado": "2026-12-16T10:47:01Z",
   "informe": {
     "entrada": 504,
     "salida": 495,
