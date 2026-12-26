@@ -4,8 +4,8 @@
   "mecanismo": "API REST propia (/api/buildings y /api/anuncios; /api/disappeared se omite a propósito)",
   "ok": false,
   "error": "buildings: tras 4 intentos: Get \"https://sismoinfo.co/api/buildings\": dial tcp 216.238.114.227:443: i/o timeout",
-  "duracion": "2m5.626551079s",
-  "obtenido": "2026-12-26T04:08:08Z",
+  "duracion": "2m5.671796968s",
+  "obtenido": "2026-12-26T11:11:08Z",
   "total": 0,
   "puntos": null
 }
