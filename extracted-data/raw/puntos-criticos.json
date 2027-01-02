@@ -4,8 +4,8 @@
   "mecanismo": "arreglos JS embebidos en el HTML (React vía Babel standalone, sin API)",
   "ok": false,
   "error": "no se pudo extraer ningún arreglo JS del HTML: el sitio cambió de forma (se esperaban PUNTOS, ALBERGUES, CLINICAS, AYUDAS, ALTA_PRIORIDAD, NECESIDADES_GENERALES, NO_DESPLAZARSE, ACTUALIZACIONES)",
-  "duracion": "243.555313ms",
-  "obtenido": "2027-01-02T01:24:59Z",
+  "duracion": "342.569085ms",
+  "obtenido": "2027-01-02T08:00:31Z",
   "total": 0,
   "puntos": null
 }

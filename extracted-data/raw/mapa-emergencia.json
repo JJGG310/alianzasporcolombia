@@ -4,8 +4,8 @@
   "mecanismo": "API REST pública (/api/snapshot, /api/novedades, /api/config)",
   "ok": false,
   "error": "snapshot: https://mapa-emergencia.artefactofilms.workers.dev/api/snapshot devolvió 404: error code: 1042\n",
-  "duracion": "68.351311ms",
-  "obtenido": "2027-01-02T01:24:59Z",
+  "duracion": "63.842982ms",
+  "obtenido": "2027-01-02T08:00:33Z",
   "total": 0,
   "puntos": null
 }
